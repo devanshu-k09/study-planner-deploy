@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1770403294626,
+    "userId": 1770390326750,
+    "name": "My Awesome Plan",
+    "createdAt": "2026-02-06T18:41:34.626Z",
+    "totalHours": 10,
+    "examDate": "",
+    "subjects": [
+      {
+        "id": 1,
+        "name": "sdf",
+        "difficulty": 3,
+        "importance": 3,
+        "weakness": 3,
+        "score": 9,
+        "allocatedMinutes": 600
+      }
+    ],
+    "schedule": [
+      {
+        "type": "study",
+        "subject": "sdf",
+        "startTime": "09:00",
+        "endTime": "19:00",
+        "duration": 600,
+        "status": "Normal"
+      }
+    ],
+    "weeklySchedule": [
+      {
+        "day": "Mon",
+        "sessions": []
+      },
+      {
+        "day": "Tue",
+        "sessions": []
+      },
+      {
+        "day": "Wed",
+        "sessions": []
+      },
+      {
+        "day": "Thu",
+        "sessions": []
+      },
+      {
+        "day": "Fri",
+        "sessions": []
+      },
+      {
+        "day": "Sat",
+        "sessions": []
+      },
+      {
+        "day": "Sun",
+        "sessions": []
+      }
+    ],
+    "focusScore": 100
+  },
+  {
+    "id": 1770472133449,
+    "userId": 1770471798647,
+    "name": "scs",
+    "createdAt": "2026-02-07T13:48:53.449Z",
+    "totalHours": 10,
+    "examDate": "",
+    "subjects": [
+      {
+        "id": 1,
+        "name": "sxds",
+        "difficulty": 3,
+        "importance": 3,
+        "weakness": 3,
+        "score": 9,
+        "allocatedMinutes": 600
+      }
+    ],
+    "schedule": [
+      {
+        "type": "study",
+        "subject": "sxds",
+        "startTime": "09:00",
+        "endTime": "19:00",
+        "duration": 600,
+        "status": "Normal"
+      }
+    ],
+    "weeklySchedule": [
+      {
+        "day": "Mon",
+        "sessions": []
+      },
+      {
+        "day": "Tue",
+        "sessions": []
+      },
+      {
+        "day": "Wed",
+        "sessions": []
+      },
+      {
+        "day": "Thu",
+        "sessions": []
+      },
+      {
+        "day": "Fri",
+        "sessions": []
+      },
+      {
+        "day": "Sat",
+        "sessions": []
+      },
+      {
+        "day": "Sun",
+        "sessions": []
+      }
+    ],
+    "intelligence": {
+      "focusScore": 75,
+      "examStrategy": "Balanced",
+      "fatigueRisk": "Moderate",
+      "daysUntilExam": null
+    }
+  }
+]
